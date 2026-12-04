@@ -3,7 +3,7 @@ import pandas as pd
 import joblib
 
 # Load the saved model
-model = joblib.load("models/final_tree.joblib")
+model = joblib.load("final_tree.joblib")
 
 # The names we show for each class number
 labels = {0: "Low risk", 1: "Mid risk", 2: "High risk"}
